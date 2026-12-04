@@ -1,0 +1,13 @@
+{
+  "name": "e2e-anthropic-context-limit",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^4.0.114",
+    "@e2e-dev/core": "^0.26.1",
+    "ai": "^7.1.0"
+  }
+}
